@@ -35,7 +35,7 @@ redirect_from:
 
   <div class="hero__bio">
     <p>
-      I am a Ph.D. student in Quantitative Marketing at HKU Business School, the University of Hong Kong,
+      I am a third-year Ph.D. student in Quantitative Marketing at HKU Business School, the University of Hong Kong,
       where I am fortunate to be advised by
       <a href="https://www.shanhhuang.com/" target="_blank" rel="noopener noreferrer">Prof. Shan Huang</a>.
     </p>
