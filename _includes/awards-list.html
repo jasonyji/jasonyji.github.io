@@ -1,11 +1,10 @@
-<ul class="awards">
+<ul class="cv-list">
 {% for award in site.data.awards %}
-  <li class="awards__item">
-    <div class="awards__text">
-      <div class="awards__name">{{ award.name }}</div>
-      <div class="awards__org">{{ award.org }}</div>
+  <li class="cv-list__item">
+    <div class="cv-list__main">
+      <strong class="cv-list__primary">{{ award.name }}</strong><span class="cv-list__secondary">, {{ award.org }}</span>
     </div>
-    <div class="awards__year">{{ award.year }}</div>
+    <div class="cv-list__date">{{ award.year }}</div>
   </li>
 {% endfor %}
 </ul>

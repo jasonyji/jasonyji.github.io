@@ -1,49 +1,76 @@
 ---
-layout: single
+layout: default
 ---
 
 {% include base_path %}
 
-<div class="research-detail">
-  <p class="research-detail__authors">{{ page.authors }}</p>
+<article class="research-detail">
+  <a class="detail-back" href="{{ base_path }}/research/">&larr; Back to Research</a>
 
-  {% if page.status %}<p><span class="research-status{% if page.section == "publication" %} research-status--published{% elsif page.status contains "Ready" %} research-status--ready{% endif %}">{{ page.status }}</span></p>{% endif %}
+  <h1 class="detail-title">{{ page.title }}</h1>
+
+  {% if page.authors %}
+    <p class="detail-authors">{{ page.authors }}</p>
+  {% endif %}
+
+  {% if page.status %}
+    {% assign detail_status_lower = page.status | downcase %}
+    {% unless detail_status_lower contains "ready for submission" %}
+      <div>
+        <span class="detail-status{% if page.section == 'publication' %} detail-status--published{% endif %}">{{ page.status }}</span>
+      </div>
+    {% endunless %}
+  {% endif %}
 
   {% if page.paperurl or page.videourl %}
-    <p>
-      {% if page.paperurl %}<a href="{{ page.paperurl }}" class="btn" style="text-decoration: none;" target="_blank">View Paper</a>{% endif %}
-      {% if page.videourl %}<a href="{{ page.videourl }}" class="btn" style="text-decoration: none;" target="_blank">Watch Talk</a>{% endif %}
-    </p>
+    <div class="detail-actions">
+      {% if page.paperurl %}
+        <a href="{{ page.paperurl }}" class="btn-editorial" target="_blank" rel="noopener noreferrer">View Paper &#8599;</a>
+      {% endif %}
+      {% if page.videourl %}
+        <a href="{{ page.videourl }}" class="btn-editorial btn-editorial--secondary" target="_blank" rel="noopener noreferrer">Watch Talk &#8599;</a>
+      {% endif %}
+    </div>
   {% endif %}
 
   {% comment %}Work-in-progress details stay private until the paper is out{% endcomment %}
   {% if page.section != "wip" %}
-  <h2>Abstract</h2>
-  <div class="research-detail__abstract">
-    {{ content }}
-  </div>
+    <h2>Abstract</h2>
+    <div class="detail-abstract">
+      {{ content }}
+    </div>
 
-  {% for fig in page.figures %}
-    <img class="research-detail__figure" src="{{ base_path }}{{ fig.src }}" alt="{{ fig.alt }}">
-  {% endfor %}
-  {% if page.figure %}
-    <img class="research-detail__figure" src="{{ base_path }}{{ page.figure }}" alt="{{ page.figure_alt }}">
-  {% endif %}
-
-  {% if page.presentations %}
-  <h2>Presentations</h2>
-  <ul class="research-presentations">
-    {% for talk in page.presentations %}
-    <li>
-      <span class="research-presentations__year">{{ talk.year }}</span>
-      <span class="research-presentations__venue">{% if talk.url %}<a href="{{ talk.url }}" target="_blank">{{ talk.name }}</a>{% else %}{{ talk.name }}{% endif %}
-        {% if talk.location or talk.by_coauthor %}<span class="research-presentations__meta">{{ talk.location }}{% if talk.location and talk.by_coauthor %} · {% endif %}{% if talk.by_coauthor %}presented by co-author{% endif %}</span>{% endif %}
-      </span>
-    </li>
+    {% for fig in page.figures %}
+      <figure class="detail-figure">
+        <img src="{{ base_path }}{{ fig.src }}" alt="{{ fig.alt }}">
+        {% if fig.alt %}<figcaption>{{ fig.alt }}</figcaption>{% endif %}
+      </figure>
     {% endfor %}
-  </ul>
-  {% endif %}
-  {% endif %}
 
-  <p class="research-detail__back"><a href="{{ base_path }}/research/">&larr; Back to Research</a></p>
-</div>
+    {% if page.figure %}
+      <figure class="detail-figure">
+        <img src="{{ base_path }}{{ page.figure }}" alt="{{ page.figure_alt }}">
+        {% if page.figure_alt %}<figcaption>{{ page.figure_alt }}</figcaption>{% endif %}
+      </figure>
+    {% endif %}
+
+    {% if page.presentations %}
+      <h2>Presentations</h2>
+      <ul class="presentations-list">
+        {% for talk in page.presentations %}
+          <li class="presentations-list__item">
+            <span class="presentations-list__year">{{ talk.year }}</span>
+            <div>
+              {% if talk.url %}<a href="{{ talk.url }}" target="_blank" rel="noopener noreferrer">{{ talk.name }}</a>{% else %}{{ talk.name }}{% endif %}
+              {% if talk.location or talk.by_coauthor %}
+                <span class="presentations-list__meta">
+                  {{ talk.location }}{% if talk.location and talk.by_coauthor %} · {% endif %}{% if talk.by_coauthor %}presented by co-author{% endif %}
+                </span>
+              {% endif %}
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endif %}
+</article>

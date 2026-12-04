@@ -1,25 +1,33 @@
 ---
-layout: single
+layout: default
 ---
 
 {% include base_path %}
 
-<div class="research-detail">
-  <p class="research-detail__authors">{% if page.term %}{{ page.term }} · {% endif %}Instructor: {{ page.instructor }}</p>
+<article class="course-detail">
+  <a class="detail-back" href="{{ base_path }}/teaching/">&larr; Back to Teaching</a>
 
-  <p class="research-detail__presentations">{{ page.program }}</p>
+  <h1 class="detail-title">{{ page.title }}</h1>
+
+  <p class="detail-authors">
+    {% if page.term %}{{ page.term }} · {% endif %}Instructor: {{ page.instructor }}
+  </p>
+
+  {% if page.program %}
+    <div>
+      <span class="detail-status">{{ page.program }}</span>
+    </div>
+  {% endif %}
 
   {% if page.responsibilities %}
     <h2>My Role</h2>
-    <div class="research-detail__abstract">
+    <div class="detail-abstract">
       <p>Teaching Assistant: {{ page.responsibilities }}</p>
     </div>
   {% endif %}
 
   <h2>Course Description</h2>
-  <div class="research-detail__abstract">
+  <div class="detail-abstract">
     {{ content }}
   </div>
-
-  <p class="research-detail__back"><a href="{{ base_path }}/teaching/">&larr; Back to Teaching</a></p>
-</div>
+</article>

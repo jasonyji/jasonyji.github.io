@@ -1,6 +1,7 @@
 ---
 title: "LLMs in Product Selection for Small E-commerce"
 section: working
+featured: true
 order: 3
 authors: 'with <a href="https://www.shanhhuang.com/" target="_blank">Shan Huang</a>'
 status: "Ready for Submission"

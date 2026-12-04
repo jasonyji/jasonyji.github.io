@@ -8,10 +8,10 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Yi Ji (計懿)"
+title                    : "Yi Ji"
 title_separator          : "-"
-name                     : &name "Yi Ji (計懿)"
-description              : &description "Yi Ji (計懿) is a PhD student in Quantitative Marketing at the University of Hong Kong, researching AI applications in marketing, economics of AI, and computational social science."
+name                     : &name "Yi Ji"
+description              : &description "Yi Ji is a PhD student in Quantitative Marketing at the University of Hong Kong, researching AI applications in marketing, economics of AI, and computational social science."
 url                      : https://jasonyji.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -22,7 +22,7 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Yi Ji (計懿)"
+  name             : "Yi Ji"
   pronouns         : # example: "she/her"  
   bio              : "PhD Student in Quant Marketing"
   location         : "Hong Kong"

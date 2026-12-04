@@ -1,36 +1,59 @@
 ---
 layout: archive
 permalink: /
-title: "About"
-seo_title: "Yi Ji (計懿)"
-author_profile: true
-redirect_from: 
+title: "Home"
+seo_title: "Yi Ji"
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
   - /cv/
   - /resume
-  - /awards/
-  - /experiences/
 ---
 
-## About Me
+{% include base_path %}
 
-Hi! I'm **Yi Ji (計懿)**, a third-year Ph.D. student in Quantitative Marketing at the <a href="https://www.hku.hk/" target="_blank">University of Hong Kong</a>, where I am fortunate to be advised by <a href="https://www.shanhhuang.com/" target="_blank">Prof. Shan Huang</a>.
+<section class="hero">
+  <div class="hero__profile">
+    <img class="hero__portrait" src="{{ base_path }}/images/{{ site.author.avatar }}" alt="{{ site.author.name }}">
+    <h1 class="hero__name">Yi Ji</h1>
+    <div class="hero__affiliation">
+      <span class="hero__title-line">Ph.D. Student in Quantitative Marketing</span><br>
+      HKU Business School
+    </div>
+    <div class="hero__meta-links">
+      <a href="{{ base_path }}/files/CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+      <span>&middot;</span>
+      {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Scholar</a>{% endif %}
+      <span>&middot;</span>
+      {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>{% endif %}
+      <span>&middot;</span>
+      {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>{% endif %}
+    </div>
+    <div class="hero__email">yi-ji-mkt [at] connect.hku.hk</div>
+  </div>
 
-Prior to joining HKU, I earned dual bachelor's degrees in Computer Science and Business Economics from the <a href="https://www.cuhk.edu.hk/english/index.html" target="_blank">Chinese University of Hong Kong</a>, where I had the privilege of working with <a href="https://www.cse.cuhk.edu.hk/~cwfu/" target="_blank">Prof. Chi-Wing Fu</a> and <a href="https://sites.google.com/view/yi-shanlee" target="_blank">Prof. Yi-Shan Lee</a>.
-
-My research lies at the intersection of **Artificial Intelligence, Marketing, and Computational Social Science**, with a particular focus on AI Applications in Marketing and the Economics of AI. I draw on large language models (LLMs), machine learning, and field experiments to understand how AI shapes decision-making, consumer behavior, and market dynamics.
-
-I am passionate about bridging academic research and real-world practice. Through collaborations with industry practitioners at leading technology companies, including ByteDance and Tencent, as well as emerging startups, I strive to develop research that is both academically rigorous and practically impactful.
-
-Feel free to reach out at **yi-ji-mkt [at] connect [dot] hku [dot] hk** or **jy [at] datawake [dot] ai**. I'm always happy to connect and exchange ideas!
-
-[//]: # (You can find my CV <a href="../files/CV.pdf" target="_blank">here</a>.)
-
----
-## Experiences
-{% include experience-timeline.html %}
-
----
-## Selected Honors & Awards
-{% include awards-list.html %}
+  <div class="hero__bio">
+    <p>
+      I am a Ph.D. student in Quantitative Marketing at HKU Business School, the University of Hong Kong,
+      where I am fortunate to be advised by
+      <a href="https://www.shanhhuang.com/" target="_blank" rel="noopener noreferrer">Prof. Shan Huang</a>.
+    </p>
+    <p>
+      My research lies at the intersection of artificial intelligence, marketing, and computational social science,
+      with a particular focus on AI applications in marketing and the economics of AI. Methodologically, I combine
+      large language models, machine learning, and large-scale field experiments to study how AI shapes
+      decision-making, consumer behavior, and market dynamics.
+    </p>
+    <p>
+      My work bridges academic research and real-world practice through close collaborations with industry
+      practitioners at leading technology companies and emerging startups, aiming to develop research that is
+      both academically rigorous and practically impactful.
+    </p>
+    <p>
+      I have worked as a research and data science intern at ByteDance, Tencent, and WeChat, as well as a consultant
+      at DataWake AI. Before HKU, I earned dual bachelor's degrees in Computer Science and Economics from the
+      Chinese University of Hong Kong.
+    </p>
+  </div>
+</section>

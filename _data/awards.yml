@@ -1,4 +1,8 @@
-# Honors & Awards on the home page, listed newest first.
+# Honors & Awards on the Experience page, listed newest first.
+
+- name: "Academic Excellence Award"
+  org: "Chinese University of Hong Kong"
+  year: "2025"
 
 - name: "Postgraduate Scholarship"
   org: "University of Hong Kong"
@@ -12,8 +16,16 @@
   org: "HKSAR Education Bureau"
   year: "2023"
 
-- name: "Silver & Bronze Awards for Outstanding Academic Performance"
-  org: "Department of Computer Science and Engineering, CUHK"
+- name: "Hong Kong, China-APEC Scholarship"
+  org: "HKSAR Education Bureau"
+  year: "2023"
+
+- name: "Mr. Akihiro Nagahara Scholarship (Full-Tuition)"
+  org: "New Asia College, CUHK"
+  year: "2023"
+
+- name: "CSE Outstanding Academic Performance"
+  org: "Chinese University of Hong Kong"
   year: "2021 – 2023"
 
 - name: "Dean's Honours List"

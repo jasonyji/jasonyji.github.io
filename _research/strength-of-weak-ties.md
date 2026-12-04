@@ -1,6 +1,7 @@
 ---
 title: '"The Strength of Weak Ties" Varies Across Viral Channels'
 section: working
+featured: true
 order: 2
 authors: 'with <a href="https://www.shanhhuang.com/" target="_blank">Shan Huang</a> and <a href="https://www.yuan-yy.com/" target="_blank">Yuan Yuan</a>'
 status: "Ready for Submission"

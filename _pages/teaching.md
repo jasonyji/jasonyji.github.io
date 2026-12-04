@@ -2,14 +2,16 @@
 layout: archive
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
+author_profile: false
 ---
 
-{% include base_path %}
 {% assign courses = site.courses | sort: "order" %}
 
-## Teaching Assistantship
-
-<div class="research-cards">
-{% for course in courses %}{% if course.section == "ta" %}{% include course-card.html course=course %}{% endif %}{% endfor %}
-</div>
+<section class="section-block" style="margin-top: 0;">
+  <div class="section-header">
+    <h2>Teaching Assistantship</h2>
+  </div>
+  <div class="research-list">
+    {% for course in courses %}{% if course.section == "ta" %}{% include course-card.html course=course %}{% endif %}{% endfor %}
+  </div>
+</section>

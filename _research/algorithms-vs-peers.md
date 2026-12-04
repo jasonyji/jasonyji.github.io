@@ -1,6 +1,7 @@
 ---
 title: "Algorithms vs. Peers in Shaping Engagement with Novel Information"
 section: working
+featured: true
 order: 1
 authors: 'with <a href="https://www.shanhhuang.com/" target="_blank">Shan Huang</a> and Leyu Lin (WeChat)'
 status: "2nd Round Major Revision at Information Systems Research"

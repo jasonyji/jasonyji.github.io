@@ -1,4 +1,4 @@
-# main links links
+# Top navigation links
 main:
   - title: "Home"
     url: /
@@ -6,35 +6,15 @@ main:
   - title: "Research"
     url: /research/
 
-  # - title: "Awards"
-  #   url: /awards/
-
-  # - title: "Experiences"
-  #   url: /experiences/
-
-  # - title: "Miscellaneous"
-  #   url: /miscellaneous/
-  
-  # - title: "Publications"
-  #   url: /publications/
-
-  # - title: "Talks"
-  #   url: /talks/    
+  - title: "Experience"
+    url: /experience/
 
   - title: "Teaching"
-    url: /teaching/    
-    
-  # - title: "Portfolio"
-  #   url: /portfolio/
-        
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
+    url: /teaching/
+
   - title: "Coursework"
     url: /coursework/
-    
-  # - title: "CV"
-  #   url: /files/CV.pdf
-    
-  # - title: "Guide"
-  #   url: /markdown/
+
+  - title: "CV"
+    url: /files/CV.pdf
+    external: true

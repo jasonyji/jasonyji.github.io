@@ -1,6 +1,31 @@
-{% include base_path %}
-<a class="research-card" href="{{ base_path }}{{ include.course.url }}">
-  <span class="research-card__title">{{ include.course.title }}</span>
-  <span class="research-card__authors">{% if include.course.term %}{{ include.course.term }} · {% endif %}Instructor: {{ include.course.instructor | strip_html }}</span>
-  <span class="research-card__authors">{{ include.course.program }}</span>
-</a>
+{% assign c = include.course %}
+{% assign desc_id = c.title | slugify | prepend: "course-desc-" %}
+{% assign stripped_desc = c.content | strip_html | strip %}
+
+<article class="paper-entry">
+  <h3 class="paper-entry__title">{{ c.title }}</h3>
+
+  <div class="paper-entry__authors">
+    {% if c.term %}{{ c.term }} &middot; {% endif %}Instructor: {{ c.instructor }}
+  </div>
+
+  {% if c.program %}
+    <div class="course-entry__program">{{ c.program }}</div>
+  {% endif %}
+
+  {% if stripped_desc != "" %}
+    <div class="paper-entry__actions">
+      <button
+        type="button"
+        class="pill-action"
+        aria-expanded="false"
+        aria-controls="{{ desc_id }}"
+        onclick="var el=document.getElementById('{{ desc_id }}');var open=el.hidden;el.hidden=!open;this.setAttribute('aria-expanded',open?'true':'false');"
+      >Course Description +</button>
+    </div>
+
+    <div id="{{ desc_id }}" class="paper-abstract-panel" hidden>
+      {{ c.content | markdownify }}
+    </div>
+  {% endif %}
+</article>
