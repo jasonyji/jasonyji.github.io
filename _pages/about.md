@@ -22,7 +22,7 @@ redirect_from:
       HKU Business School
     </div>
     <div class="hero__meta-links">
-      <a href="{{ base_path }}/files/CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+      <a href="https://www.hkubs.hku.hk/people/yi-ji/" target="_blank" rel="noopener noreferrer">HKU</a>
       <span>&middot;</span>
       {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Scholar</a>{% endif %}
       <span>&middot;</span>

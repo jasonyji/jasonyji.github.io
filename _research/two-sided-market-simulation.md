@@ -1,5 +1,5 @@
 ---
-title: "Simulating Two-Sided Markets with LLM Agents"
+title: "Simulating Consumer Behavior with LLM-Based Agents"
 section: wip
 sitemap: false
 excerpt: ""
