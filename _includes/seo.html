@@ -9,7 +9,7 @@
 {% if page.seo_title %}
   {% assign seo_title = page.seo_title %}
 {% elsif page.title %}
-  {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
+  {% assign seo_title = site.title | append: " " | append: site.title_separator | append: " " | append: page.title %}
 {% endif %}
 
 {% if seo_title %}
