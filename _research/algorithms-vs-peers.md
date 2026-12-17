@@ -4,7 +4,7 @@ section: working
 featured: true
 order: 1
 authors: 'with <a href="https://www.shanhhuang.com/" target="_blank">Shan Huang</a> and Leyu Lin (WeChat)'
-status: "2nd Round Major Revision at Information Systems Research"
+status: "2nd Round Major Revision at Information Systems Research (Forwarded from EC ’24)"
 paperurl: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5374344"
 presentations:  # newest first
   - year: 2025

@@ -242,12 +242,19 @@ p {
 .hero__portrait {
   width: 248px;
   aspect-ratio: 1 / 1;
-  object-fit: cover;
-  object-position: center center;
+  overflow: hidden;
   border-radius: 6px;
   border: 1px solid var(--border);
   box-shadow: 0 8px 24px rgba(28, 27, 25, 0.06);
   background-color: var(--bg-subtle);
+}
+
+.hero__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 22%;
+  transform: scale(1.3);
 }
 
 .hero__name {

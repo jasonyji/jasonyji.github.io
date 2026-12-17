@@ -15,7 +15,9 @@ redirect_from:
 
 <section class="hero">
   <div class="hero__profile">
-    <img class="hero__portrait" src="{{ base_path }}/images/{{ site.author.avatar }}" alt="{{ site.author.name }}">
+    <div class="hero__portrait">
+      <img src="{{ base_path }}/images/{{ site.author.avatar }}" alt="{{ site.author.name }}">
+    </div>
     <h1 class="hero__name">Yi Ji</h1>
     <div class="hero__affiliation">
       <span class="hero__title-line">Ph.D. Student in Quantitative Marketing</span><br>
