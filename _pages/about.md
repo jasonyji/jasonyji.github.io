@@ -30,7 +30,10 @@ redirect_from:
       <span>&middot;</span>
       {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>{% endif %}
     </div>
-    <div class="hero__email">yi-ji-mkt [at] connect.hku.hk</div>
+    <div class="hero__contact">
+      yi-ji-mkt [at] connect.hku.hk<br>
+      Office: Room 1326, K.K. Leung Building
+    </div>
   </div>
 
   <div class="hero__bio">
